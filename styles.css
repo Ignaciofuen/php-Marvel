@@ -5,18 +5,20 @@
 
 body{
     margin: 0;
+    min-height: 100vh; 
     display: grid;
     place-items: center;
-    height: 100vh;
     font-family: system-ui, sans-serif;
     text-align: center;
     place-content: center;
-   
     overflow-x: hidden;
+    
+    padding: 1rem; 
+    box-sizing: border-box;
 }
 
 header{
-    padding: auto;
+    padding: 1rem;
 }
 
 main h1{
@@ -37,12 +39,13 @@ main h2{
 .card{
     margin: 0 auto;
     padding:0 auto;
-    width: 300px;
+    width: 100%;
+    max-width: 300px;
     background: #1c1f2b;
     text-align: center;
     border-radius: 10px;
     position: relative;
-
+    
 }
 
 @property --angle{
